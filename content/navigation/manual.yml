@@ -26,6 +26,8 @@ chapters:
         sections: []
         is_change: false
         is_new: false
+      - id: editor-test-page
+        sections: []
   - id: character-creation
     title: manual.character_creation
     sections:
