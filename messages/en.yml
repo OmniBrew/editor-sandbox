@@ -892,7 +892,7 @@ hit_points_at_first_text: "{die} + {mod} modifier"
 hit_points_at_higher_title: Hit Points at higher levels
 hit_points_at_higher_text: "{die} (or {min}) + {mod} modifier"
 homepage:
-  title: Mass Effect + D&D 5th Edition
+  title: Mass Effect + D&D 5th Edition (editor check)
   subtitle: An Unofficial D&D 5th Edition homebrew for Mass Effect
   get_started: Get Started
   build_character: Build a Character
